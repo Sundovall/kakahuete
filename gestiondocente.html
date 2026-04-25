@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión Docente - ITLA</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #000000;">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="50" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-fill"></i> Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="cafe-digital.html">Café Digital</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gestion-docente.html">Gestión Docente</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-warning text-dark px-3 ms-2 fw-bold" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="bg-light py-2 border-bottom">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0 small">
+          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Inicio</a></li>
+          <li class="breadcrumb-item active">Gestión Docente</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+<header class="bg-dark text-white" role="banner">
+    <div class="container py-2">
+        <div class="d-flex justify-content-between align-items-center">
+            <a href="index.html" class="d-flex align-items-center text-decoration-none">
+                <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png"
+                    alt="ITLA" height="40">
+            </a>
+
+            <div class="d-flex align-items-center gap-3">
+                <form class="d-flex" action="#" method="get" role="search">
+                    <input type="search" class="form-control form-control-sm me-2"
+                        placeholder="Buscar..." name="s">
+                    <button class="btn btn-outline-light btn-sm" type="submit">Buscar</button>
+                </form>
+
+                <div class="dropdown">
+                    <button class="btn btn-outline-light btn-sm dropdown-toggle" data-bs-toggle="dropdown">
+                        Enlaces
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="http://www.gob.do/">Servicios Gob</a></li>
+                        <li><a class="dropdown-item" href="http://www.911.gob.do/">9-1-1</a></li>
+                        <li><a class="dropdown-item" href="http://www.311.gob.do/">3-1-1</a></li>
+                        <li><a class="dropdown-item" href="http://www.becas.gob.do/">Becas</a></li>
+                        <li><a class="dropdown-item" href="http://www.dominicana.gob.do/">Dominicana GOB</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <ul class="navbar-nav flex-row flex-wrap gap-3">
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">Sobre ITLA</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="quienes-somos.html">Quienes somos</a></li>
+                        <li><a class="dropdown-item" href="historia.html">Historia</a></li>
+                        <li><a class="dropdown-item" href="rectoria.html">Rectoría</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="oferta-academica.html">Oferta Académica</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="gestiondocente.html">Gestión Docente</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="cafe-digital.html">Café Digital</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="transparencia.html">Transparencia</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="contacto.html">Contacto</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+  <div class="container my-5">
+    <h3 class="fw-bold mb-4">Accesos Rápidos</h3>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3">
+        <a href="https://aulavirtual.itla.edu.do/" class="text-decoration-none">
+          <div class="card border-0 shadow-sm text-center p-4 h-100 card-hover">
+            <i class="bi bi-laptop fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold text-dark">Aula Virtual</h5>
+            <p class="text-muted small mb-0">Accede al LMS para gestionar tus cursos y estudiantes.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <a href="https://sigeiacademico.itla.edu.do/" class="text-decoration-none">
+          <div class="card border-0 shadow-sm text-center p-4 h-100">
+            <i class="bi bi-grid-3x3-gap fs-1 text-success mb-3"></i>
+            <h5 class="fw-bold text-dark">Campus Virtual</h5>
+            <p class="text-muted small mb-0">Sistema de Gestión Institucional - SIGEIA.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <a href="cafe-digital.html" class="text-decoration-none">
+          <div class="card border-0 shadow-sm text-center p-4 h-100">
+            <i class="bi bi-cup-hot fs-1 text-warning mb-3"></i>
+            <h5 class="fw-bold text-dark">Café Digital</h5>
+            <p class="text-muted small mb-0">Recursos pedagógicos y capacitación docente.</p>
+          </div>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <a href="contacto.html" class="text-decoration-none">
+          <div class="card border-0 shadow-sm text-center p-4 h-100">
+            <i class="bi bi-headset fs-1 text-info mb-3"></i>
+            <h5 class="fw-bold text-dark">Soporte TI</h5>
+            <p class="text-muted small mb-0">Asistencia técnica para problemas con sistemas.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="bg-light py-5">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <h3 class="fw-bold mb-4">Procesos Docentes</h3>
+          <div class="accordion" id="accordionDocente">
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+              <h2 class="accordion-header">
+                <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                  <i class="bi bi-calendar-check me-2 text-primary"></i> Calificación y evaluaciones
+                </button>
+              </h2>
+              <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#accordionDocente">
+                <div class="accordion-body text-muted small">
+                  Las calificaciones deben ser registradas en el Campus Virtual (SIGEIA) dentro de los plazos establecidos por el calendario académico. Cualquier inconveniente debe reportarse al coordinador de carrera.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                  <i class="bi bi-file-earmark-text me-2 text-success"></i> Planificación de clases
+                </button>
+              </h2>
+              <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionDocente">
+                <div class="accordion-body text-muted small">
+                  Cada docente debe entregar su planificación semestral al inicio de cada período académico. Los formatos están disponibles en el Café Digital ITLA.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                  <i class="bi bi-person-badge me-2 text-warning"></i> Contratación y renovación
+                </button>
+              </h2>
+              <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionDocente">
+                <div class="accordion-body text-muted small">
+                  Los contratos docentes se gestionan a través del Departamento de Recursos Humanos. Para renovaciones, presentar la documentación requerida con al menos 30 días de anticipación.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border-0 mb-2 shadow-sm">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
+                  <i class="bi bi-mortarboard me-2 text-info"></i> Capacitación y desarrollo
+                </button>
+              </h2>
+              <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionDocente">
+                <div class="accordion-body text-muted small">
+                  El ITLA ofrece programas de formación continua para docentes a través del Café Digital ITLA. Revisa el calendario de talleres y webinars disponibles en la plataforma.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <h3 class="fw-bold mb-4">Documentos para Docentes</h3>
+          <ul class="list-group list-group-flush shadow-sm rounded">
+            <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+              <span><i class="bi bi-file-pdf text-danger me-2"></i>Manual del Docente ITLA</span>
+              <a href="#" class="btn btn-outline-danger btn-sm"><i class="bi bi-download"></i> Descargar</a>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+              <span><i class="bi bi-file-word text-primary me-2"></i>Formato Planificación de Clase</span>
+              <a href="#" class="btn btn-outline-primary btn-sm"><i class="bi bi-download"></i> Descargar</a>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+              <span><i class="bi bi-file-spreadsheet text-success me-2"></i>Hoja de Calificaciones</span>
+              <a href="#" class="btn btn-outline-success btn-sm"><i class="bi bi-download"></i> Descargar</a>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+              <span><i class="bi bi-file-pdf text-danger me-2"></i>Reglamento Académico</span>
+              <a href="#" class="btn btn-outline-danger btn-sm"><i class="bi bi-download"></i> Descargar</a>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+              <span><i class="bi bi-file-earmark text-secondary me-2"></i>Calendario Académico 2025</span>
+              <a href="#" class="btn btn-outline-secondary btn-sm"><i class="bi bi-download"></i> Descargar</a>
+            </li>
+          </ul>
+
+          <div class="alert alert-warning d-flex align-items-start gap-2 mt-4 border-0 shadow-sm">
+            <i class="bi bi-exclamation-triangle-fill mt-1"></i>
+            <div>
+              <strong>Recuerda:</strong>
+              <p class="mb-0 small">El registro de calificaciones debe completarse antes del cierre del período. Cualquier consulta, comunícate al <strong>(809)-738-4852</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <footer class="bg-dark text-white pt-5 pb-4 border-top border-primary border-4">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-12 col-md-4 text-center text-md-start">
+            <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="Logo ITLA" height="60" class="mb-3"/>
+            <p class="small text-secondary pe-md-4">
+              El Instituto Tecnológico de las Américas (ITLA) es una institución técnica de educación superior, fundada en el año 2000 por el Estado Dominicano.
+            </p>
+            <div class="mt-4">
+              <h6 class="text-uppercase fw-bold text-primary mb-3 small">Síguenos</h6>
+              <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <h5 class="fw-bold mb-4 border-bottom border-secondary pb-2">Contacto</h5>
+            <ul class="list-unstyled small text-secondary">
+              <li class="mb-2"><i class="bi bi-geo-alt-fill text-primary me-2"></i> Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica.</li>
+              <li class="mb-2"><i class="bi bi-telephone-fill text-primary me-2"></i> (809) 738-4852</li>
+              <li class="mb-2"><i class="bi bi-printer-fill text-primary me-2"></i> (809) 793-2557</li>
+              <li class="mb-3"><i class="bi bi-envelope-fill text-primary me-2"></i> info@itla.edu.do</li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <h5 class="fw-bold mb-4 border-bottom border-secondary pb-2">Ubicación</h5>
+            <div class="ratio ratio-16x9 shadow-sm rounded overflow-hidden border border-secondary">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.561845110996!2d-69.6645396!3d18.4559286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf84025d57d77d%3A0x6b84003d76793c12!2sITLA!5e0!3m2!1ses!2sdo!4v1713980000000!5m2!1ses!2sdo" allowfullscreen="" loading="lazy" style="border: 0"></iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5 pt-4 border-top border-secondary align-items-center">
+          <div class="col-md-8 text-center text-md-start">
+            <p class="small text-secondary mb-0">
+              © 2026 Instituto Tecnológico de Las Américas (ITLA). Todos los derechos reservados.
+            </p>
+          </div>
+          <div class="col-md-4 text-center text-md-end mt-3 mt-md-0">
+            <img src="https://itla.edu.do/wp-content/uploads/2026/01/LOGO-ISO-INDOCAL.jpg" alt="Certificación ISO" height="35" class="bg-white p-1 rounded"/>
+          </div>
+        </div>
+
+        <div class="row mt-4 pt-4 border-top border-secondary text-center">
+            <div class="col-12">
+                <h6 class="text-uppercase fw-bold text-secondary mb-3 small">Certificaciones NORTIC Obtenidas</h6>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                    <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/180" height="100" width="100" frameborder="0" scrolling="no" class="rounded shadow-sm"></iframe>
+                    <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/179" height="100" width="100" frameborder="0" scrolling="no" class="rounded shadow-sm"></iframe>
+                    <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/182" height="100" width="100" frameborder="0" scrolling="no" class="rounded shadow-sm"></iframe>
+                    <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/181" height="100" width="100" frameborder="0" scrolling="no" class="rounded shadow-sm"></iframe>
+                    <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/645" height="100" width="100" frameborder="0" scrolling="no" class="rounded shadow-sm"></iframe>
+                </div>
+            </div>
+        </div>
+      </div>
+    </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
